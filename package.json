@@ -1,8 +1,11 @@
 {
-  "name": "mcp-replicate-flux",
+  "name": "@iflow-mcp/ozgrozer-mcp-replicate-flux",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "bin": {
+    "iflow-mcp-ozgrozer-mcp-replicate-flux": "./index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },

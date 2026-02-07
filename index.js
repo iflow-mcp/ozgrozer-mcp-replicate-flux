@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 const { z } = require('zod')
 const { McpServer } = require('@modelcontextprotocol/sdk/server/mcp.js')
 const {
